@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+data/*.db
+data/repos/
+
+# Models
+*.bin
+*.pkl
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Archives, media, and keys
+*.tar.gz
+*.mp4
+*.pem
+
+# AI assistant configs
+.agents/
+.claude/
